@@ -5,8 +5,32 @@
 > colored balls into matching cash buckets. Beat the level's payout goal, bank the
 > surplus, buy wild crystal balls and slow-mo, and push your luck one more level.*
 
-**Status:** 📝 Design phase — this repo currently contains design documentation only.
-No game code yet. The next milestone is the **M0 core-loop prototype** (see the roadmap).
+**Status:** 🛠️ **M0 core-loop prototype implemented** (TypeScript + PixiJS + Matter.js).
+Design docs live in [`docs/`](docs/). Next up: the M1 juice/level-lifecycle pass
+(see [`docs/03-roadmap.md`](docs/03-roadmap.md)).
+
+## Running the prototype
+
+```bash
+npm install
+npm run dev      # Vite dev server — open the printed URL (use your phone for portrait)
+```
+
+Other scripts:
+
+```bash
+npm run build      # type-check + production build into dist/
+npm run preview    # serve the production build (host-exposed for phone testing)
+npm test           # Vitest unit tests (RNG determinism, goal math)
+npm run typecheck  # tsc --noEmit
+```
+
+**How to play the M0 loop:** A 15s **study** countdown lets you pre-aim — drag the
+orange **ramp** to rotate it, drag either white **gap handle** to resize the
+**sieve**. Tap **DROP NOW** to start early. During the **drop**, keep adjusting in
+real time to steer falling balls into the **matching-color bucket** (small balls fall
+through the sieve gap to the center; big balls ride the slopes to the sides). Beat the
+**goal** to clear; tap **PLAY AGAIN** for a fresh ball sequence.
 
 ---
 

@@ -1,0 +1,24 @@
+{
+  "name": "moneyballs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moneyballs — a one-thumb physics arcade game (M0 core-loop prototype)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0",
+    "pixi.js": "^8.6.6"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.8",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  }
+}

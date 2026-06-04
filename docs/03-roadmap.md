@@ -6,16 +6,25 @@
 
 ---
 
-## M0 — Core-loop prototype  *(prove the fun)*
+## M0 — Core-loop prototype  *(prove the fun)* — ✅ **IMPLEMENTED**
 **Goal:** prove that *steering a readable cascade into the right buckets is fun.*
-- One hand-built board (no generation yet).
-- Matter.js drop with tuned restitution + velocity caps + seeded RNG.
-- 3 ball colors, S/M/L sizes.
-- Two adjustable objects: **resizable sieve** (signature mechanic) + **rotatable ramp**.
-- Colored buckets + basic scoring (match = full value).
-- PixiJS render synced to physics; minimal HUD.
-- **Exit criteria:** it's fun to play for 60 seconds on a phone. If not, iterate on
-  physics tuning and controls *before* anything else.
+- [x] One hand-built board (no generation yet) — `src/game/board.ts`.
+- [x] Matter.js drop with tuned restitution + **velocity cap** + seeded RNG —
+      `src/physics/engine.ts`, `src/core/rng.ts`.
+- [x] 3 ball colors, S/M/L sizes — `src/config.ts`, `src/game/balls.ts`.
+- [x] Two adjustable objects: **resizable sieve** (signature) + **rotatable ramp**,
+      drag/handle controls — `src/input/controls.ts`.
+- [x] Colored buckets + scoring (match = full value), goal + win/lose, study→drop→
+      resolve micro-loop with countdown & Drop-Now — `src/game/Game.ts`.
+- [x] PixiJS render synced to physics; minimal HUD — `src/render/view.ts`, `src/ui/hud.ts`.
+- [x] Builds clean (`npm run build`), unit tests pass (`npm test`), headless physics
+      smoke-checked (no tunneling through thin geometry).
+- **Exit criteria (still to do — needs a human):** confirm it's *fun* to play for
+  60 seconds on a real phone. The `🔬` rows below are what that playtest answers.
+
+  > ⚠️ **Verification gap:** this was built and verified headless (typecheck + build +
+  > tests + a physics smoke test). It has **not** been visually run in a browser yet.
+  > First step on a machine with a browser: `npm run dev` and watch a full drop.
 
 ## M1 — Level lifecycle  *(make it a "level")*
 - Study phase + 60s countdown + **Drop Now** skip + ghost-trajectory hint.

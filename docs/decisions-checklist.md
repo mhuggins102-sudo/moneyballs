@@ -34,9 +34,9 @@
 | 13 | **Ergonomics** | All interactables in lower 2/3 thumb zone (portrait) | ✅ | §C.13, §H |
 | 14 | **Accessibility** | color-blind palette+icons, reduce-motion, haptics, hand-mirror, game-speed | ✅ | §C.14, §H |
 | 15 | **Audio / juice** | combo-pitched coins, near-miss whoosh, splash, scaled shake, particles — first-class | ✅ | §C.15, §D |
-| T1 | **Language** | TypeScript | ✅ | tech §stack |
-| T2 | **Renderer** | PixiJS (Phaser fallback) | 🔬 confirm at M0 | tech §stack |
-| T3 | **Physics engine** | Matter.js (Rapier.js fallback) | ✅ | tech §stack |
+| T1 | **Language** | TypeScript | 🔒 in use (M0) | tech §stack |
+| T2 | **Renderer** | PixiJS v8 (Phaser fallback) | 🔒 integrated & builds (M0) | tech §stack |
+| T3 | **Physics engine** | Matter.js (Rapier.js fallback) | 🔒 in use; velocity cap < geometry thickness to prevent tunneling | tech §stack |
 | T4 | **Mobile packaging** | Capacitor + PWA | ✅ | tech §stack |
 | T5 | **Preview/hosting** | Netlify | ✅ | tech §stack |
 | T6 | **Title** | *Moneyballs* (working) | 🤔 | §A |
